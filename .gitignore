@@ -1,0 +1,7 @@
+out/
+build/
+dist/
+*.class
+nbproject/private/
+.idea/
+.vscode/
