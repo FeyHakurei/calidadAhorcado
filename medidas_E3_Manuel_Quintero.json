@@ -1,0 +1,200 @@
+{
+  "schema_version": "PSM-CMEPPS-2026-E3",
+  "project_metadata": {
+    "student_id": "Manuel Fernando Quintero Posso",
+    "repository_url": "https://github.com/FeyHakurei/calidadAhorcado",
+    "loc_counting_criterion": "Lineas fisicas Java no vacias y no comentadas; se excluyen las lineas cuyo contenido, tras eliminar los espacios laterales, comienza por //, /* o *. Se aplica el mismo criterio al archivo src/Ahorcado.java de ambas releases."
+  },
+  "metric_mapping_from_e1": [
+    {
+      "e1_original_name": "E-EST",
+      "canonical_metric_id": "PLAN_EFFORT_ESTIMATED",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "E-REAL",
+      "canonical_metric_id": "PLAN_EFFORT_ACTUAL",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "E-REAL(f)",
+      "canonical_metric_id": "RES_EFFORT_BY_PHASE",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "U-COM",
+      "canonical_metric_id": "PLAN_ISSUES_COMMITTED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "U-FIN",
+      "canonical_metric_id": "PLAN_ISSUES_COMPLETED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "CT-MED",
+      "canonical_metric_id": "PLAN_UNIT_CYCLE_TIME",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "D-INY(f)",
+      "canonical_metric_id": "QUAL_DEFECTS_INJECTED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "D-ELIM(f)",
+      "canonical_metric_id": "QUAL_DEFECTS_REMOVED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "D-REG",
+      "canonical_metric_id": "QUAL_REGRESSION_DEFECTS",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "LOC",
+      "canonical_metric_id": "SIZE_LOC_TOTAL",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "Δ-LOC",
+      "canonical_metric_id": "SIZE_LOC_DELTA",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "N-CLS",
+      "canonical_metric_id": "SIZE_CLASSES_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "N-MET",
+      "canonical_metric_id": "SIZE_METHODS_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "PROD-F",
+      "canonical_metric_id": "PERF_PRODUCTIVITY_LOC_H",
+      "unit": "loc_per_hour"
+    },
+    {
+      "e1_original_name": "ERR-EST",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_SIGNED",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "ABS-ERR",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_ABS",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "T-REL / C-REL",
+      "canonical_metric_id": "TECH_RELEASE_INFO",
+      "unit": "metadata"
+    },
+    {
+      "e1_original_name": "T-PUB",
+      "canonical_metric_id": "TECH_LEAD_TIME_DELIVERY",
+      "unit": "hours"
+    }
+  ],
+  "increments": {
+    "v1.0": {
+      "release_tag": "v1.0",
+      "release_url": "https://github.com/FeyHakurei/calidadAhorcado/releases/tag/v1.0",
+      "release_date": "2026-12-15T22:20:34Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 105,
+        "PLAN_EFFORT_ACTUAL": 53,
+        "PLAN_ISSUES_COMMITTED": 1,
+        "PLAN_ISSUES_COMPLETED": 1,
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 17,
+          "design": 3,
+          "code": 4,
+          "compile": 0,
+          "test": 6,
+          "postmortem": 23
+        },
+        "SIZE_LOC_TOTAL": 161,
+        "SIZE_LOC_DELTA": 161,
+        "SIZE_CLASSES_COUNT": 1,
+        "SIZE_METHODS_COUNT": 5,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_REGRESSION_DEFECTS": null,
+        "PERF_PRODUCTIVITY_LOC_H": 182.26,
+        "PERF_ESTIMATION_ERROR_SIGNED": -49.52,
+        "PERF_ESTIMATION_ERROR_ABS": 49.52,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.0",
+          "date": "2026-12-15T22:20:34Z",
+          "commit": "40d5fc0688effd04d0581eaa7232b69e5641c886"
+        },
+        "TECH_LEAD_TIME_DELIVERY": 0.16
+      },
+      "custom_metrics": {}
+    },
+    "v1.1": {
+      "release_tag": "v1.1",
+      "release_url": "https://github.com/FeyHakurei/calidadAhorcado/releases/tag/v1.1",
+      "release_date": "2026-12-19T11:42:20Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 215,
+        "PLAN_EFFORT_ACTUAL": 89,
+        "PLAN_ISSUES_COMMITTED": 5,
+        "PLAN_ISSUES_COMPLETED": 5,
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 10,
+          "design": 10,
+          "code": 49,
+          "compile": 3,
+          "test": 10,
+          "postmortem": 7
+        },
+        "SIZE_LOC_TOTAL": 310,
+        "SIZE_LOC_DELTA": 149,
+        "SIZE_CLASSES_COUNT": 1,
+        "SIZE_METHODS_COUNT": 15,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_REGRESSION_DEFECTS": 0,
+        "PERF_PRODUCTIVITY_LOC_H": 208.99,
+        "PERF_ESTIMATION_ERROR_SIGNED": -58.6,
+        "PERF_ESTIMATION_ERROR_ABS": 58.6,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.1",
+          "date": "2026-12-19T11:42:20Z",
+          "commit": "6cc6f1f8082265ad13836abdbe25267753d466a9"
+        },
+        "TECH_LEAD_TIME_DELIVERY": 0.14
+      },
+      "custom_metrics": {}
+    }
+  }
+}
